@@ -1,0 +1,7 @@
+{
+  "linhas_cobertas": 725,
+  "linhas_totais": 1000,
+  "amostras_ms": [120, 180, 240, 310, 400],
+  "arquivos_mexidos": ["rotas.py", "teste.py", "readme.md"],
+  "incidentes": null
+}

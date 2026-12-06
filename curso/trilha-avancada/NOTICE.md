@@ -64,6 +64,22 @@ A caixa [`caixas/harness-engineering.md`](./caixas/harness-engineering.md) comen
 
 Não há código, pesos nem produto dessas fontes nesta pasta. Citar **não** transfere licença nem implica endosso.
 
+## @WillDobrev — harness do zero (citação, não código)
+
+A caixa [`caixas/harness-do-zero.md`](./caixas/harness-do-zero.md) comenta o post de Will Dobrev (@WillDobrev, 04/12/2026) que resume um workshop de Tejas Kumar (IBM). Texto da caixa, templates e o loop em `caixas/harness-zero/` são originais desta trilha. Os números do demo (25 passos, 300 mil tokens, 2 centavos em 28.072 tokens, cache 2 a 3 vezes mais barato, 120 passos) permanecem alegação da fonte (`ilustrativo_nao_medido`). A simulação offline não é medição de LLM (`llm_real` = `nao_calibrado`). Custo de cache com modelo real e modelo local contra API também ficam `nao_calibrado`. Não vimos o workshop. Não há cópia do post nesta pasta.
+
+- https://x.com/WillDobrev/status/2128892587247383006 (04/12/2026; acesso 2026-12-06)
+
+Citar **não** transfere licença nem implica endosso.
+
+## Cinder Zhang — FIN 43900, semana 11 (citação do endereço, sem cópia)
+
+A caixa [`caixas/numero-no-codigo.md`](./caixas/numero-no-codigo.md) aponta a semana 11 de FIN 43900, AI in Finance, de Cinder Zhang (Purdue). O repositório não tem arquivo de licença: todos os direitos reservados a quem os detém. Esta trilha não copia texto, lab, slide nem página daquele repositório. O domínio da caixa é um parecer de serviço (cobertura, latência, churn, incidentes), não o material do curso. Skill, script, verificador, personas e a simulação em `caixas/parecer-numero/` são originais. Um LLM real no parecer ou no painel fica `nao_calibrado`.
+
+- https://github.com/CinderZhang/FIN43900-Fall2026/tree/main/lessons/week-11 (acesso 2026-12-06)
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Lindholm et al. — livro CUP (citação / leitura, não obra derivada)
 
 Lindholm, Wahlström, Lindsten & Schön, *Machine Learning — A First Course for Engineers and Scientists*, Cambridge University Press, 2022, ISBN 9781108843607. Site: https://smlbook.org.
