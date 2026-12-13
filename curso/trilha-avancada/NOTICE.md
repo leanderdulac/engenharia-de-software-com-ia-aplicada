@@ -94,6 +94,17 @@ A caixa [`caixas/rag-hibrido-do-zero.md`](./caixas/rag-hibrido-do-zero.md) apont
 
 Citar o endereço **não** transfere licença nem implica endosso.
 
+## Wang et al. — CodeAct, CS329Z e AgentCore (citação, não código)
+
+A caixa [`caixas/runtime-codeact.md`](./caixas/runtime-codeact.md) aponta o paper de CodeAct (ICML 2024), o curso aberto CS329Z — Engineering AI Agents e a documentação pública do Amazon Bedrock AgentCore Code Interpreter. Todos os direitos reservados a quem os detém. Esta trilha não copia texto, slide, código, benchmark nem exercita a nuvem. O domínio da caixa é um conjunto sintético de logs, métricas e tabelas. Catálogo fixo, emissor determinístico, prelude e a medição em `caixas/runtime-codeact/` são originais. Geração de código por modelo de linguagem, custo, relógio de parede, Firecracker, gVisor, microVM e o isolamento do AgentCore ficam `nao_calibrado`.
+
+- Wang et al., 2024: https://arxiv.org/abs/2402.01030
+- https://cs329z.stanford.edu
+- https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-tool.html
+- https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/code-interpreter-session-characteristics.html
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Lindholm et al. — livro CUP (citação / leitura, não obra derivada)
 
 Lindholm, Wahlström, Lindsten & Schön, *Machine Learning — A First Course for Engineers and Scientists*, Cambridge University Press, 2022, ISBN 9781108843607. Site: https://smlbook.org.
