@@ -80,6 +80,20 @@ A caixa [`caixas/numero-no-codigo.md`](./caixas/numero-no-codigo.md) aponta a se
 
 Citar o endereço **não** transfere licença nem implica endosso.
 
+## Stanford CS329Z e papers de recuperação (citação, não código)
+
+A caixa [`caixas/rag-hibrido-do-zero.md`](./caixas/rag-hibrido-do-zero.md) aponta o curso aberto CS329Z — Engineering AI Agents e papers públicos de RAG, BM25, RRF, DPR, HNSW e ColBERT. Todos os direitos reservados a quem os detém. Esta trilha não copia texto, slide, exercício nem trecho desses materiais. O domínio da caixa é um corpus sintético de runbooks. Projeção, BM25, grafo, fusão e o passo do agente em `caixas/rag-hibrido/` são originais. Embedding neural, ColBERT, cross-encoder, relógio de parede e latência de banco vetorial em produção ficam `nao_calibrado`.
+
+- https://cs329z.stanford.edu
+- Lewis et al., 2020: https://arxiv.org/abs/2005.11401
+- Robertson e Zaragoza, 2009: https://doi.org/10.1561/1500000019
+- Cormack, Clarke e Buettcher, 2009: https://doi.org/10.1145/1571941.1572114
+- Karpukhin et al., 2020: https://arxiv.org/abs/2004.04906
+- Malkov e Yashunin: https://arxiv.org/abs/1603.09320
+- Khattab e Zaharia, 2020: https://arxiv.org/abs/2004.12832
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Lindholm et al. — livro CUP (citação / leitura, não obra derivada)
 
 Lindholm, Wahlström, Lindsten & Schön, *Machine Learning — A First Course for Engineers and Scientists*, Cambridge University Press, 2022, ISBN 9781108843607. Site: https://smlbook.org.
