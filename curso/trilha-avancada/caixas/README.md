@@ -1,6 +1,6 @@
 # Caixas de estudo de caso
 
-Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero e número no código têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/` e `parecer-numero/lab/`.
+Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código e RAG híbrido têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/` e `rag-hibrido/lab/`.
 
 | Caixa | Tempo | Liga |
 | --- | ---: | --- |
@@ -10,3 +10,4 @@ Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, n
 | [Vários harnesses](./multi-harness.md) | ~30–45 min | A7, A14, M09; caixas de harness e tática |
 | [Harness do zero](./harness-do-zero.md) | ~30–45 min | módulo 4 (orçamento por seção); caixas de harness e multi-harness |
 | [Número no código, julgamento no modelo](./numero-no-codigo.md) | ~30–45 min | módulo 3 (§3.4, skill); guardrail do módulo 2; A14; M09; caixa multi-harness |
+| [RAG híbrido do zero](./rag-hibrido-do-zero.md) | ~30–45 min | M01 (buscar antes de gerar); A14; caixa número no código |
