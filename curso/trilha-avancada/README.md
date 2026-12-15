@@ -63,6 +63,7 @@ Não são módulo. Sem CA. **Fora** das 78 h, das horas do A13/A14 e das 240 h. 
 | [Número no código, julgamento no modelo](./caixas/numero-no-codigo.md) | ~30–45 min | módulo 3 (§3.4, skill); guardrail do módulo 2; A14; M09; caixa multi-harness |
 | [RAG híbrido do zero](./caixas/rag-hibrido-do-zero.md) | ~30–45 min | M01 (buscar antes de gerar); A14; caixa número no código |
 | [Execução de código em runtime e CodeAct](./caixas/runtime-codeact.md) | ~30–45 min | caixa harness do zero (teto e laço); A7 (verificador); módulo 4 |
+| [Pipeline da Hugging Face, por dentro](./caixas/pipeline-hf-por-dentro.md) | ~30–45 min | M01 (temperature, modelo pronto); A1 (tokens/logits); A2 (o bloco); A14 (score ≠ certeza) |
 
 ### Nota sobre A2 ter saído antes de A1
 
@@ -102,7 +103,7 @@ python modulo-a13/lab/lab_a13.py         # A13.1–A13.5 → modulo-a13/saidas/c
 python modulo-a14/lab/lab_a14.py         # A14.1–A14.6 → modulo-a14/saidas/ca14.json
 python -m pytest -q                      # inclui modelos pequenos (marca `modelo`)
 python -m pytest -q -m "not modelo"      # só CPU, sem baixar pesos de 135M / configs HF
-python -m pytest caixas/testes -q        # links/âncoras das caixas /teamwork, harness, tática, multi-harness, harness do zero, número no código, RAG híbrido e runtime CodeAct
+python -m pytest caixas/testes -q        # links/âncoras das caixas /teamwork, harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct e pipeline HF
 ```
 
 Detalhes, Colab e checkpoints: [`modulo-a2/README.md`](./modulo-a2/README.md), [`modulo-a11/README.md`](./modulo-a11/README.md), [`modulo-a8/README.md`](./modulo-a8/README.md), [`modulo-a9/README.md`](./modulo-a9/README.md), [`modulo-a10/README.md`](./modulo-a10/README.md), [`modulo-a1/README.md`](./modulo-a1/README.md), [`modulo-a0/README.md`](./modulo-a0/README.md), [`modulo-a3/README.md`](./modulo-a3/README.md), [`modulo-a4/README.md`](./modulo-a4/README.md), [`modulo-a5/README.md`](./modulo-a5/README.md), [`modulo-a6/README.md`](./modulo-a6/README.md), [`modulo-a7/README.md`](./modulo-a7/README.md), [`modulo-a12/README.md`](./modulo-a12/README.md), [`modulo-a13/README.md`](./modulo-a13/README.md), [`modulo-a14/README.md`](./modulo-a14/README.md), caixas [`caixas/antigravity-teamwork.md`](./caixas/antigravity-teamwork.md), [`caixas/harness-engineering.md`](./caixas/harness-engineering.md), [`caixas/programacao-tatica-vs-estrategica.md`](./caixas/programacao-tatica-vs-estrategica.md) e [`caixas/multi-harness.md`](./caixas/multi-harness.md), [`caixas/harness-do-zero.md`](./caixas/harness-do-zero.md), [`caixas/numero-no-codigo.md`](./caixas/numero-no-codigo.md), [`caixas/rag-hibrido-do-zero.md`](./caixas/rag-hibrido-do-zero.md) e [`caixas/runtime-codeact.md`](./caixas/runtime-codeact.md), leituras [`leituras.md`](./leituras.md). A11.2 tenta o Granite 1B-A400M; se não couber, o JSON traz `nao_coube` e a config ainda vale. A8.5, A9.5 e A10.6 (T4 / harness / IC / G grande / custo/1k) ficam `nao_calibrado` nesta CPU. A13.3 tenta mean-pool SmolLM2; se falhar, declara TF-IDF.
@@ -117,4 +118,4 @@ O fork `leanderdulac/curso-de-engenharia-de-IA` (upstream `lucianoon/llm-course`
 
 ## O que vem depois deste PR
 
-Trilha A0–A14 nesta pilha, caixas `/teamwork`, [harness](./caixas/harness-engineering.md), [tática](./caixas/programacao-tatica-vs-estrategica.md), [multi-harness](./caixas/multi-harness.md), [harness do zero](./caixas/harness-do-zero.md), [número no código](./caixas/numero-no-codigo.md), [RAG híbrido](./caixas/rag-hibrido-do-zero.md) e [runtime CodeAct](./caixas/runtime-codeact.md), e [`leituras.md`](./leituras.md).
+Trilha A0–A14 nesta pilha, caixas `/teamwork`, [harness](./caixas/harness-engineering.md), [tática](./caixas/programacao-tatica-vs-estrategica.md), [multi-harness](./caixas/multi-harness.md), [harness do zero](./caixas/harness-do-zero.md), [número no código](./caixas/numero-no-codigo.md), [RAG híbrido](./caixas/rag-hibrido-do-zero.md) e [runtime CodeAct](./caixas/runtime-codeact.md), [pipeline HF](./caixas/pipeline-hf-por-dentro.md), e [`leituras.md`](./leituras.md).
