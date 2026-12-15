@@ -1,0 +1,86 @@
+{
+  "caixa": "pipeline-hf-por-dentro",
+  "modelo": "brinquedo léxico binário, sem Transformer, sem download",
+  "frases_curtas": 22,
+  "concordancia_pipeline_manual": 1.0,
+  "acuracia_pipeline_curtas": 0.8636,
+  "truncamento": {
+    "max_len_pipeline": 8,
+    "casos": [
+      {
+        "esperado": "NEGATIVO",
+        "pipeline_maxlen8": "POSITIVO",
+        "manual_sem_truncar": "NEGATIVO",
+        "pipeline_errou": true,
+        "manual_acertou": true,
+        "tokens_total": 14,
+        "tokens_descartados": 6
+      },
+      {
+        "esperado": "POSITIVO",
+        "pipeline_maxlen8": "NEGATIVO",
+        "manual_sem_truncar": "POSITIVO",
+        "pipeline_errou": true,
+        "manual_acertou": true,
+        "tokens_total": 14,
+        "tokens_descartados": 6
+      },
+      {
+        "esperado": "NEGATIVO",
+        "pipeline_maxlen8": "POSITIVO",
+        "manual_sem_truncar": "POSITIVO",
+        "pipeline_errou": true,
+        "manual_acertou": false,
+        "tokens_total": 11,
+        "tokens_descartados": 3
+      },
+      {
+        "esperado": "POSITIVO",
+        "pipeline_maxlen8": "NEGATIVO",
+        "manual_sem_truncar": "NEGATIVO",
+        "pipeline_errou": true,
+        "manual_acertou": false,
+        "tokens_total": 11,
+        "tokens_descartados": 3
+      }
+    ],
+    "pipeline_errou_em": 4,
+    "manual_acertou_em": 2,
+    "de": 4
+  },
+  "padding": {
+    "lote": 6,
+    "diferenca_max_prob_positivo": 0.0
+  },
+  "temperatura": {
+    "score_medio_por_temperatura": {
+      "0.5": 0.884,
+      "1.0": 0.834,
+      "2.0": 0.7442
+    },
+    "argmax_estavel": true
+  },
+  "unk_por_idioma": {
+    "en": {
+      "frases": 12,
+      "tokens": 34,
+      "unk": 2,
+      "taxa_unk": 0.0588,
+      "acuracia_pipeline": 0.9167
+    },
+    "pt": {
+      "frases": 10,
+      "tokens": 27,
+      "unk": 16,
+      "taxa_unk": 0.5926,
+      "acuracia_pipeline": 0.8
+    }
+  },
+  "nao_calibrado": [
+    "llm_real",
+    "transformers_hf_real",
+    "tokenizer_bpe_real",
+    "latencia_relogio",
+    "acuracia_em_dado_real"
+  ]
+}
