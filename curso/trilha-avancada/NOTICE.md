@@ -111,6 +111,14 @@ Lindholm, Wahlström, Lindsten & Schön, *Machine Learning — A First Course fo
 
 O aviso de uso pessoal do rascunho/PDF (o aluno deve reler na cópia que baixar) restringe a **uso pessoal**: sem redistribuição, revenda ou uso em **obras derivadas**. Esta pasta **não** contém o PDF, **não** traduz capítulos, **não** copia figuras, exercícios, notação nem a ordem do livro. [`leituras.md`](./leituras.md) aponta o site para o aluno baixar. Aula e lab do A14 são texto original da trilha.
 
+## Hugging Face — LLM Course (citação do endereço, sem cópia)
+
+A caixa [`caixas/pipeline-hf-por-dentro.md`](./caixas/pipeline-hf-por-dentro.md) aponta o curso aberto LLM Course, da Hugging Face, como desenho pedagógico (começar pelo `pipeline()`, depois abrir a caixa). O curso é Apache-2.0; esta trilha não copia texto, notebook nem exercício dele. Texto, lab e testes da caixa são originais desta trilha — autor Leandro França de Mello, lançamento EXP Codes. Modelo real da Hugging Face, tokenizer BPE real e acurácia em dado real ficam `nao_calibrado`.
+
+- https://huggingface.co/learn/llm-course/chapter1/1 (acesso 2026-12-15)
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.
