@@ -1,6 +1,6 @@
 # Caixas de estudo de caso
 
-Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido e runtime CodeAct têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/` e `runtime-codeact/lab/`.
+Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct e pipeline HF têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/`, `runtime-codeact/lab/` e `pipeline-hf/lab/`.
 
 | Caixa | Tempo | Liga |
 | --- | ---: | --- |
@@ -12,3 +12,4 @@ Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, n
 | [Número no código, julgamento no modelo](./numero-no-codigo.md) | ~30–45 min | módulo 3 (§3.4, skill); guardrail do módulo 2; A14; M09; caixa multi-harness |
 | [RAG híbrido do zero](./rag-hibrido-do-zero.md) | ~30–45 min | M01 (buscar antes de gerar); A14; caixa número no código |
 | [Execução de código em runtime e CodeAct](./runtime-codeact.md) | ~30–45 min | caixa harness do zero (teto e laço); A7 (verificador); módulo 4 |
+| [Pipeline da Hugging Face, por dentro](./pipeline-hf-por-dentro.md) | ~30–45 min | M01 (temperature, modelo pronto); A1 (tokens/logits); A2 (o bloco); A14 (score ≠ certeza) |
