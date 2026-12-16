@@ -119,6 +119,10 @@ A caixa [`caixas/pipeline-hf-por-dentro.md`](./caixas/pipeline-hf-por-dentro.md)
 
 Citar o endereço **não** transfere licença nem implica endosso.
 
+## Entrevista — quando usar e quando não usar (texto original)
+
+A caixa [`caixas/entrevista-quando-usar.md`](./caixas/entrevista-quando-usar.md) é exercício original desta trilha: quinze cenários, gabarito com o módulo que sustenta cada resposta e um verificador offline. Não há cópia de banca, post ou lista de entrevista. Taxa de aprovação de entrevista, candidato humano e juiz por modelo de linguagem ficam `nao_calibrado`. O JSON mede só folhas sintéticas.
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.

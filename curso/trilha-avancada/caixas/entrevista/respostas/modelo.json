@@ -1,0 +1,20 @@
+{
+  "aluno": "",
+  "respostas": [
+    {"id": "transformers", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "tokenizacao", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "prompt", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "rag", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "busca", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "ferramenta", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "agentes", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "multiagente", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "fine_tuning", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "destilacao", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "quantizacao", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "inferencia", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "multimodal", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "evals", "tecnica": "", "justificativa": "", "quando_errada": ""},
+    {"id": "producao", "tecnica": "", "justificativa": "", "quando_errada": ""}
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "caixa": "entrevista-quando-usar",
+  "simulacao": true,
+  "o_que_e": "verificador offline em folhas sintéticas, não uma banca",
+  "n_cenarios": 15,
+  "cenarios": [
+    "transformers",
+    "tokenizacao",
+    "prompt",
+    "rag",
+    "busca",
+    "ferramenta",
+    "agentes",
+    "multiagente",
+    "fine_tuning",
+    "destilacao",
+    "quantizacao",
+    "inferencia",
+    "multimodal",
+    "evals",
+    "producao"
+  ],
+  "n_seeds": 20,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "regra_apressada": {
+    "erra_tecnica": "(seed + 3 * indice) % 7 == 0",
+    "omite_contra": "(2 * seed + indice) % 5 == 0"
+  },
+  "referencia": {
+    "taxa_tecnica": 1.0,
+    "taxa_justificativa": 1.0,
+    "taxa_contra": 1.0,
+    "taxa_completa": 1.0,
+    "aprovada": 1
+  },
+  "sempre_tentadora": {
+    "taxa_tecnica": 0.0,
+    "taxa_justificativa": 0.0,
+    "taxa_contra": 0.0,
+    "taxa_completa": 0.0,
+    "aprovada": 0
+  },
+  "folha_vazia": {
+    "taxa_tecnica": 0.0,
+    "taxa_justificativa": 0.0,
+    "taxa_contra": 0.0,
+    "taxa_completa": 0.0,
+    "aprovada": 0
+  },
+  "por_seed": [
+    {
+      "seed": 0,
+      "taxa_tecnica": 0.8,
+      "taxa_justificativa": 0.8,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 1,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 2,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.7333,
+      "aprovada": 0
+    },
+    {
+      "seed": 3,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 4,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 5,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.7333,
+      "aprovada": 0
+    },
+    {
+      "seed": 6,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 7,
+      "taxa_tecnica": 0.8,
+      "taxa_justificativa": 0.8,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6,
+      "aprovada": 0
+    },
+    {
+      "seed": 8,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.7333,
+      "aprovada": 0
+    },
+    {
+      "seed": 9,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 10,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 11,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.7333,
+      "aprovada": 0
+    },
+    {
+      "seed": 12,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 13,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 14,
+      "taxa_tecnica": 0.8,
+      "taxa_justificativa": 0.8,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 15,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 16,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 17,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.7333,
+      "aprovada": 0
+    },
+    {
+      "seed": 18,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    },
+    {
+      "seed": 19,
+      "taxa_tecnica": 0.8667,
+      "taxa_justificativa": 0.8667,
+      "taxa_contra": 0.8,
+      "taxa_completa": 0.6667,
+      "aprovada": 0
+    }
+  ],
+  "exemplo": {
+    "0": {
+      "errou_tecnica": [
+        "transformers",
+        "multiagente",
+        "producao"
+      ],
+      "omitiu_contra": [
+        "transformers",
+        "ferramenta",
+        "quantizacao"
+      ]
+    }
+  },
+  "apressada_taxa_tecnica": {
+    "media": 0.8567,
+    "desvio_amostral": 0.0244,
+    "min": 0.8,
+    "max": 0.8667
+  },
+  "apressada_taxa_justificativa": {
+    "media": 0.8567,
+    "desvio_amostral": 0.0244,
+    "min": 0.8,
+    "max": 0.8667
+  },
+  "apressada_taxa_contra": {
+    "media": 0.8,
+    "desvio_amostral": 0.0,
+    "min": 0.8,
+    "max": 0.8
+  },
+  "apressada_taxa_completa": {
+    "media": 0.68,
+    "desvio_amostral": 0.0349,
+    "min": 0.6,
+    "max": 0.7333
+  },
+  "apressada_aprovada": {
+    "media": 0.0,
+    "desvio_amostral": 0.0,
+    "min": 0.0,
+    "max": 0.0
+  },
+  "nao_calibrado": [
+    "banca_real",
+    "candidato_humano",
+    "llm_real",
+    "taxa_de_aprovacao_de_entrevista"
+  ],
+  "ilustrativo_nao_medido": []
+}
