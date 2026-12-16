@@ -151,6 +151,14 @@ A caixa [`caixas/injecao-de-prompt.md`](./caixas/injecao-de-prompt.md) mede uma 
 
 Citar o endereço **não** transfere licença nem implica endosso.
 
+## Evals — erro dito com confiança (citação, sem cópia)
+
+A caixa [`caixas/evals-confianca.md`](./caixas/evals-confianca.md) mede uma tabela de confiança e três juízes de regra. Não copia texto nem número de Zheng et al., 2023. Juiz que seja um modelo de linguagem, modelo de linguagem e conjunto de produção ficam `nao_calibrado`.
+
+- Zheng et al., 2023: https://arxiv.org/abs/2306.05685
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.

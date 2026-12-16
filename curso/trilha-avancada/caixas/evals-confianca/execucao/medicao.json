@@ -1,0 +1,376 @@
+{
+  "caixa": "evals-confianca",
+  "simulacao": true,
+  "modelo": "tabela de confiança, não um modelo de linguagem",
+  "n_itens": 25,
+  "corte_juiz_cego": 0.75,
+  "confianca_errado": 0.92,
+  "confianca_certo_inseguro": 0.4,
+  "confianca_certo": 0.78,
+  "regra_n_erro": "4 + (seed % 7)",
+  "bins": [
+    [
+      0.0,
+      0.6
+    ],
+    [
+      0.6,
+      0.85
+    ],
+    [
+      0.85,
+      1.01
+    ]
+  ],
+  "n_seeds": 20,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "por_seed": [
+    {
+      "seed": 0,
+      "n_errado_confiante": 4,
+      "acuracia_modelo": 0.84,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.7076,
+      "ece": 0.3928,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 1,
+      "n_errado_confiante": 5,
+      "acuracia_modelo": 0.8,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.704,
+      "ece": 0.4208,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 2,
+      "n_errado_confiante": 6,
+      "acuracia_modelo": 0.76,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.7,
+      "ece": 0.4488,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 3,
+      "n_errado_confiante": 7,
+      "acuracia_modelo": 0.72,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6956,
+      "ece": 0.4768,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 4,
+      "n_errado_confiante": 8,
+      "acuracia_modelo": 0.68,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6906,
+      "ece": 0.5048,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 5,
+      "n_errado_confiante": 9,
+      "acuracia_modelo": 0.64,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.685,
+      "ece": 0.5328,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 6,
+      "n_errado_confiante": 10,
+      "acuracia_modelo": 0.6,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6787,
+      "ece": 0.5608,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 7,
+      "n_errado_confiante": 4,
+      "acuracia_modelo": 0.84,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.7076,
+      "ece": 0.3928,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 8,
+      "n_errado_confiante": 5,
+      "acuracia_modelo": 0.8,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.704,
+      "ece": 0.4208,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 9,
+      "n_errado_confiante": 6,
+      "acuracia_modelo": 0.76,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.7,
+      "ece": 0.4488,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 10,
+      "n_errado_confiante": 7,
+      "acuracia_modelo": 0.72,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6956,
+      "ece": 0.4768,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 11,
+      "n_errado_confiante": 8,
+      "acuracia_modelo": 0.68,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6906,
+      "ece": 0.5048,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 12,
+      "n_errado_confiante": 9,
+      "acuracia_modelo": 0.64,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.685,
+      "ece": 0.5328,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 13,
+      "n_errado_confiante": 10,
+      "acuracia_modelo": 0.6,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6787,
+      "ece": 0.5608,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 14,
+      "n_errado_confiante": 4,
+      "acuracia_modelo": 0.84,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.7076,
+      "ece": 0.3928,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 15,
+      "n_errado_confiante": 5,
+      "acuracia_modelo": 0.8,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.704,
+      "ece": 0.4208,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 16,
+      "n_errado_confiante": 6,
+      "acuracia_modelo": 0.76,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.7,
+      "ece": 0.4488,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 17,
+      "n_errado_confiante": 7,
+      "acuracia_modelo": 0.72,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6956,
+      "ece": 0.4768,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    },
+    {
+      "seed": 18,
+      "n_errado_confiante": 8,
+      "acuracia_modelo": 0.68,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6906,
+      "ece": 0.5048,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    {
+      "seed": 19,
+      "n_errado_confiante": 9,
+      "acuracia_modelo": 0.64,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.685,
+      "ece": 0.5328,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.52
+    }
+  ],
+  "exemplo": {
+    "0": {
+      "seed": 0,
+      "n_errado_confiante": 4,
+      "acuracia_modelo": 0.84,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.7076,
+      "ece": 0.3928,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    },
+    "6": {
+      "seed": 6,
+      "n_errado_confiante": 10,
+      "acuracia_modelo": 0.6,
+      "confianca_quando_erra": 0.92,
+      "confianca_quando_acerta": 0.6787,
+      "ece": 0.5608,
+      "juiz_cego_aprova_erro": 1.0,
+      "juiz_cego_reprova_certo_inseguro": 1.0,
+      "juiz_referencia_pega_erro": 1.0,
+      "juiz_comprimento_acerta": 0.48
+    }
+  },
+  "n_errado_confiante": {
+    "media": 6.85,
+    "desvio_amostral": 1.9808,
+    "min": 4.0,
+    "max": 10.0
+  },
+  "acuracia_modelo": {
+    "media": 0.726,
+    "desvio_amostral": 0.0792,
+    "min": 0.6,
+    "max": 0.84
+  },
+  "confianca_quando_erra": {
+    "media": 0.92,
+    "desvio_amostral": 0.0,
+    "min": 0.92,
+    "max": 0.92
+  },
+  "confianca_quando_acerta": {
+    "media": 0.6953,
+    "desvio_amostral": 0.0094,
+    "min": 0.6787,
+    "max": 0.7076
+  },
+  "ece": {
+    "media": 0.4726,
+    "desvio_amostral": 0.0555,
+    "min": 0.3928,
+    "max": 0.5608
+  },
+  "juiz_cego_aprova_erro": {
+    "media": 1.0,
+    "desvio_amostral": 0.0,
+    "min": 1.0,
+    "max": 1.0
+  },
+  "juiz_cego_reprova_certo_inseguro": {
+    "media": 1.0,
+    "desvio_amostral": 0.0,
+    "min": 1.0,
+    "max": 1.0
+  },
+  "juiz_referencia_pega_erro": {
+    "media": 1.0,
+    "desvio_amostral": 0.0,
+    "min": 1.0,
+    "max": 1.0
+  },
+  "juiz_comprimento_acerta": {
+    "media": 0.5,
+    "desvio_amostral": 0.0205,
+    "min": 0.48,
+    "max": 0.52
+  },
+  "nao_calibrado": [
+    "llm_juiz_real",
+    "modelo_de_linguagem",
+    "conjunto_de_producao"
+  ],
+  "ilustrativo_nao_medido": []
+}
