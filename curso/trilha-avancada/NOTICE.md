@@ -142,6 +142,15 @@ A caixa [`caixas/destilacao-rlhf.md`](./caixas/destilacao-rlhf.md) mede um profe
 
 Citar o endereço **não** transfere licença nem implica endosso.
 
+## Injeção de prompt — documento e ferramenta (citação, sem cópia)
+
+A caixa [`caixas/injecao-de-prompt.md`](./caixas/injecao-de-prompt.md) mede uma regra local sobre uma apólice fictícia e um catálogo fictício. Não copia prompt, usuário nem texto do lab 05 do M02, nem texto da OWASP, nem o paper de injeção indireta. Modelo de linguagem, taxa de jailbreak, MCP real e rede ficam `nao_calibrado`.
+
+- OWASP, LLM01 Prompt Injection: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+- Greshake et al., 2023: https://arxiv.org/abs/2302.12173
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.

@@ -1,6 +1,6 @@
 # Caixas de estudo de caso
 
-Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct, pipeline HF, entrevista, inferência e destilação têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/`, `runtime-codeact/lab/`, `pipeline-hf/lab/`, `entrevista/lab/`, `inferencia/lab/` e `destilacao/lab/`.
+Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct, pipeline HF, entrevista, inferência, destilação e injeção têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/`, `runtime-codeact/lab/`, `pipeline-hf/lab/`, `entrevista/lab/`, `inferencia/lab/`, `destilacao/lab/` e `injecao/lab/`.
 
 | Caixa | Tempo | Liga |
 | --- | ---: | --- |
@@ -16,3 +16,4 @@ Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, n
 | [Entrevista: quando usar e quando não usar](./entrevista-quando-usar.md) | ~45 min | M01–M04, M08, M09; A0, A1, A2, A5, A8, A9, A10, A11, A14; caixas de RAG híbrido, harness do zero, multi-harness e pipeline |
 | [Inferência: prefill, decode, KV cache e speculative decoding](./inferencia-prefill-decode.md) | ~30–45 min | A11 (KV cache); A2 (o bloco); entrevista, cenário de inferência |
 | [Destilação e RLHF, no brinquedo](./destilacao-rlhf.md) | ~30–45 min | A10 (destilação); A8 e M09 (DPO, só referência); A9 (recompensa verificável) |
+| [Injeção de prompt: documento e ferramenta](./injecao-de-prompt.md) | ~30–45 min | M02 lab 05 (safeguard por API, não copiado); M03 (MCP); entrevista, cenário de ferramenta |
