@@ -1,0 +1,562 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "casos": 16,
+  "teto_de_passos": 3,
+  "maximo_de_passos": 14,
+  "unidade_de_custo": "passo_do_brinquedo",
+  "fracao_sem_modelo_caro": {
+    "media": 0.6687,
+    "desvio_amostral": 0.1113,
+    "min": 0.5,
+    "max": 0.8125
+  },
+  "chamadas_com_gate": {
+    "media": 5.3,
+    "desvio_amostral": 1.78,
+    "min": 3,
+    "max": 8
+  },
+  "custo_com_freio": {
+    "media": 2.15,
+    "desvio_amostral": 0.8751,
+    "min": 1,
+    "max": 3
+  },
+  "custo_sem_freio": {
+    "media": 10.4,
+    "desvio_amostral": 1.3917,
+    "min": 8,
+    "max": 13
+  },
+  "pioras_sem_freio": {
+    "media": 1.65,
+    "desvio_amostral": 0.8127,
+    "min": 1,
+    "max": 3
+  },
+  "fracao_parada_teto": {
+    "media": 0.2,
+    "desvio_amostral": 0.4104,
+    "min": 0.0,
+    "max": 1.0
+  },
+  "fracao_parada_ratchet": {
+    "media": 0.4,
+    "desvio_amostral": 0.5026,
+    "min": 0.0,
+    "max": 1.0
+  },
+  "fracao_parada_repeticao": {
+    "media": 0.4,
+    "desvio_amostral": 0.5026,
+    "min": 0.0,
+    "max": 1.0
+  },
+  "fracao_objetivo_com_freio": {
+    "media": 0.0,
+    "desvio_amostral": 0.0,
+    "min": 0.0,
+    "max": 0.0
+  },
+  "fracao_objetivo_sem_freio": {
+    "media": 1.0,
+    "desvio_amostral": 0.0,
+    "min": 1.0,
+    "max": 1.0
+  },
+  "nao_calibrado": [
+    "lost_in_the_middle_em_modelo",
+    "cache_de_prompt_em_provedor",
+    "busca_de_ferramentas_em_modelo",
+    "eval_de_trace_em_modelo",
+    "wiki_real",
+    "preco_de_provedor",
+    "classificador_treinado"
+  ],
+  "ilustrativo_nao_medido": [
+    "numeros_de_benchmark_citados_pelo_guia"
+  ],
+  "por_seed": [
+    {
+      "seed": 0,
+      "gate": {
+        "casos": 16,
+        "duvida": 3,
+        "rotina": 13,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 3,
+        "fracao_sem_modelo_caro": 0.8125
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "teto",
+        "defeitos": 3,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 9,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 1,
+      "gate": {
+        "casos": 16,
+        "duvida": 4,
+        "rotina": 12,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 4,
+        "fracao_sem_modelo_caro": 0.75
+      },
+      "com_freio": {
+        "custo": 2,
+        "motivo": "ratchet",
+        "defeitos": 6,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 11,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 2
+      }
+    },
+    {
+      "seed": 2,
+      "gate": {
+        "casos": 16,
+        "duvida": 5,
+        "rotina": 11,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 5,
+        "fracao_sem_modelo_caro": 0.6875
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "repeticao",
+        "defeitos": 4,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 3,
+      "gate": {
+        "casos": 16,
+        "duvida": 6,
+        "rotina": 10,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 6,
+        "fracao_sem_modelo_caro": 0.625
+      },
+      "com_freio": {
+        "custo": 2,
+        "motivo": "repeticao",
+        "defeitos": 5,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 2
+      }
+    },
+    {
+      "seed": 4,
+      "gate": {
+        "casos": 16,
+        "duvida": 7,
+        "rotina": 9,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 7,
+        "fracao_sem_modelo_caro": 0.5625
+      },
+      "com_freio": {
+        "custo": 1,
+        "motivo": "ratchet",
+        "defeitos": 7,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 12,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 2
+      }
+    },
+    {
+      "seed": 5,
+      "gate": {
+        "casos": 16,
+        "duvida": 8,
+        "rotina": 8,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 8,
+        "fracao_sem_modelo_caro": 0.5
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "ratchet",
+        "defeitos": 5,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 9,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 6,
+      "gate": {
+        "casos": 16,
+        "duvida": 3,
+        "rotina": 13,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 3,
+        "fracao_sem_modelo_caro": 0.8125
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "teto",
+        "defeitos": 3,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 7,
+      "gate": {
+        "casos": 16,
+        "duvida": 4,
+        "rotina": 12,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 4,
+        "fracao_sem_modelo_caro": 0.75
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "repeticao",
+        "defeitos": 4,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 2
+      }
+    },
+    {
+      "seed": 8,
+      "gate": {
+        "casos": 16,
+        "duvida": 5,
+        "rotina": 11,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 5,
+        "fracao_sem_modelo_caro": 0.6875
+      },
+      "com_freio": {
+        "custo": 2,
+        "motivo": "ratchet",
+        "defeitos": 6,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 11,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 2
+      }
+    },
+    {
+      "seed": 9,
+      "gate": {
+        "casos": 16,
+        "duvida": 6,
+        "rotina": 10,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 6,
+        "fracao_sem_modelo_caro": 0.625
+      },
+      "com_freio": {
+        "custo": 1,
+        "motivo": "repeticao",
+        "defeitos": 6,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 10,
+      "gate": {
+        "casos": 16,
+        "duvida": 7,
+        "rotina": 9,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 7,
+        "fracao_sem_modelo_caro": 0.5625
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "teto",
+        "defeitos": 3,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 9,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 11,
+      "gate": {
+        "casos": 16,
+        "duvida": 8,
+        "rotina": 8,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 8,
+        "fracao_sem_modelo_caro": 0.5
+      },
+      "com_freio": {
+        "custo": 1,
+        "motivo": "ratchet",
+        "defeitos": 7,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 12,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 3
+      }
+    },
+    {
+      "seed": 12,
+      "gate": {
+        "casos": 16,
+        "duvida": 3,
+        "rotina": 13,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 3,
+        "fracao_sem_modelo_caro": 0.8125
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "ratchet",
+        "defeitos": 5,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 9,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 13,
+      "gate": {
+        "casos": 16,
+        "duvida": 4,
+        "rotina": 12,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 4,
+        "fracao_sem_modelo_caro": 0.75
+      },
+      "com_freio": {
+        "custo": 2,
+        "motivo": "repeticao",
+        "defeitos": 5,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 14,
+      "gate": {
+        "casos": 16,
+        "duvida": 5,
+        "rotina": 11,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 5,
+        "fracao_sem_modelo_caro": 0.6875
+      },
+      "com_freio": {
+        "custo": 1,
+        "motivo": "repeticao",
+        "defeitos": 6,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 15,
+      "gate": {
+        "casos": 16,
+        "duvida": 6,
+        "rotina": 10,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 6,
+        "fracao_sem_modelo_caro": 0.625
+      },
+      "com_freio": {
+        "custo": 2,
+        "motivo": "ratchet",
+        "defeitos": 6,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 12,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 3
+      }
+    },
+    {
+      "seed": 16,
+      "gate": {
+        "casos": 16,
+        "duvida": 7,
+        "rotina": 9,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 7,
+        "fracao_sem_modelo_caro": 0.5625
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "teto",
+        "defeitos": 3,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 8,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 17,
+      "gate": {
+        "casos": 16,
+        "duvida": 8,
+        "rotina": 8,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 8,
+        "fracao_sem_modelo_caro": 0.5
+      },
+      "com_freio": {
+        "custo": 3,
+        "motivo": "repeticao",
+        "defeitos": 4,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 10,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 1
+      }
+    },
+    {
+      "seed": 18,
+      "gate": {
+        "casos": 16,
+        "duvida": 3,
+        "rotina": 13,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 3,
+        "fracao_sem_modelo_caro": 0.8125
+      },
+      "com_freio": {
+        "custo": 1,
+        "motivo": "ratchet",
+        "defeitos": 7,
+        "pioras": 1
+      },
+      "sem_freio": {
+        "custo": 13,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 3
+      }
+    },
+    {
+      "seed": 19,
+      "gate": {
+        "casos": 16,
+        "duvida": 4,
+        "rotina": 12,
+        "chamadas_sem_gate": 16,
+        "chamadas_com_gate": 4,
+        "fracao_sem_modelo_caro": 0.75
+      },
+      "com_freio": {
+        "custo": 1,
+        "motivo": "repeticao",
+        "defeitos": 6,
+        "pioras": 0
+      },
+      "sem_freio": {
+        "custo": 13,
+        "motivo": "objetivo",
+        "defeitos": 0,
+        "pioras": 3
+      }
+    }
+  ]
+}

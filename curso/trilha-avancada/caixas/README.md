@@ -1,6 +1,6 @@
 # Caixas de estudo de caso
 
-Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct, pipeline HF, entrevista, inferência, destilação, injeção e evals têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/`, `runtime-codeact/lab/`, `pipeline-hf/lab/`, `entrevista/lab/`, `inferencia/lab/`, `destilacao/lab/`, `injecao/lab/` e `evals-confianca/lab/`.
+Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct, pipeline HF, entrevista, inferência, destilação, injeção, evals e Second Brain OS têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/`, `runtime-codeact/lab/`, `pipeline-hf/lab/`, `entrevista/lab/`, `inferencia/lab/`, `destilacao/lab/`, `injecao/lab/`, `evals-confianca/lab/` e `second-brain-os/lab/`.
 
 | Caixa | Tempo | Liga |
 | --- | ---: | --- |
@@ -18,3 +18,4 @@ Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, n
 | [Destilação e RLHF, no brinquedo](./destilacao-rlhf.md) | ~30–45 min | A10 (destilação); A8 e M09 (DPO, só referência); A9 (recompensa verificável) |
 | [Injeção de prompt: documento e ferramenta](./injecao-de-prompt.md) | ~30–45 min | M02 lab 05 (safeguard por API, não copiado); M03 (MCP); entrevista, cenário de ferramenta |
 | [Evals: o erro dito com confiança](./evals-confianca.md) | ~30–45 min | A14 (hold-out); M08 (eval); caixa do pipeline (score ≠ certeza); entrevista, cenário de evals |
+| [Second Brain OS: lacunas que o guia mostra](./second-brain-os.md) | ~30–45 min | cópia MIT em `second-brain-os/fonte-mit/`; M02 lab 01; harness do zero; evals; RAG híbrido |
