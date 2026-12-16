@@ -123,6 +123,16 @@ Citar o endereço **não** transfere licença nem implica endosso.
 
 A caixa [`caixas/entrevista-quando-usar.md`](./caixas/entrevista-quando-usar.md) é exercício original desta trilha: quinze cenários, gabarito com o módulo que sustenta cada resposta e um verificador offline. Não há cópia de banca, post ou lista de entrevista. Taxa de aprovação de entrevista, candidato humano e juiz por modelo de linguagem ficam `nao_calibrado`. O JSON mede só folhas sintéticas.
 
+## Inferência — prefill, decode e speculative decoding (citação, sem cópia)
+
+A caixa [`caixas/inferencia-prefill-decode.md`](./caixas/inferencia-prefill-decode.md) conta prefill, KV cache e speculative decoding num brinquedo determinístico. Não copia texto nem tabela dos papers. GPU, vLLM, PagedAttention, relógio e tokens por segundo ficam `nao_calibrado`. O relógio de KV cache do A11 não é reescrito aqui.
+
+- Leviathan, Kalman e Matias, 2023: https://arxiv.org/abs/2211.17192
+- Chen et al., 2023: https://arxiv.org/abs/2302.01318
+- Kwon et al., 2023: https://arxiv.org/abs/2309.06180
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.
