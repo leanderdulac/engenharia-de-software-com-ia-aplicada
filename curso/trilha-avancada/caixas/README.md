@@ -1,6 +1,6 @@
 # Caixas de estudo de caso
 
-Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct, pipeline HF e entrevista têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/`, `runtime-codeact/lab/`, `pipeline-hf/lab/` e `entrevista/lab/`.
+Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, nas +4 h do A14 nem nas 240 h de M01–M09. Sem checkpoint CA. A caixa `/teamwork` não tem lab. As caixas de harness, tática, multi-harness, harness do zero, número no código, RAG híbrido, runtime CodeAct, pipeline HF, entrevista e inferência têm simulação offline (não é LLM; sem API), em `harness/lab/`, `tatica/lab/`, `multi/lab/`, `harness-zero/lab/`, `parecer-numero/lab/`, `rag-hibrido/lab/`, `runtime-codeact/lab/`, `pipeline-hf/lab/`, `entrevista/lab/` e `inferencia/lab/`.
 
 | Caixa | Tempo | Liga |
 | --- | ---: | --- |
@@ -14,3 +14,4 @@ Leituras **opcionais**. **Não** entram nas 78 h de A0–A12, nas +4 h do A13, n
 | [Execução de código em runtime e CodeAct](./runtime-codeact.md) | ~30–45 min | caixa harness do zero (teto e laço); A7 (verificador); módulo 4 |
 | [Pipeline da Hugging Face, por dentro](./pipeline-hf-por-dentro.md) | ~30–45 min | M01 (temperature, modelo pronto); A1 (tokens/logits); A2 (o bloco); A14 (score ≠ certeza) |
 | [Entrevista: quando usar e quando não usar](./entrevista-quando-usar.md) | ~45 min | M01–M04, M08, M09; A0, A1, A2, A5, A8, A9, A10, A11, A14; caixas de RAG híbrido, harness do zero, multi-harness e pipeline |
+| [Inferência: prefill, decode, KV cache e speculative decoding](./inferencia-prefill-decode.md) | ~30–45 min | A11 (KV cache); A2 (o bloco); entrevista, cenário de inferência |
