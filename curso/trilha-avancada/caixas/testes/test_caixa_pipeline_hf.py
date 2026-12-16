@@ -1,15 +1,32 @@
-"""Testes da caixa pipeline-hf-por-dentro: links, âncoras e números do JSON."""
+"""Testes da caixa pipeline-hf-por-dentro: links, âncoras e números do JSON.
 
+O lab entra por importlib, com nome próprio. `import simular` solto
+colide com o lab da caixa de harness, que também se chama simular.
+"""
+
+import importlib.util
 import json
 import re
 import sys
 from pathlib import Path
 
 CAIXAS = Path(__file__).parent.parent
-sys.path.insert(0, str(CAIXAS / "pipeline-hf" / "lab"))
+LAB = CAIXAS / "pipeline-hf" / "lab"
 
-from modelo import manual, pipeline  # noqa: E402
-from simular import medir  # noqa: E402
+
+def _carregar(nome: str, arquivo: str):
+    spec = importlib.util.spec_from_file_location(nome, LAB / arquivo)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[nome] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+_modelo = _carregar("pipeline_hf_modelo", "modelo.py")
+_simular = _carregar("pipeline_hf_simular", "simular.py")
+manual = _modelo.manual
+pipeline = _modelo.pipeline
+medir = _simular.medir
 
 TEXTO = (CAIXAS / "pipeline-hf-por-dentro.md").read_text(encoding="utf-8")
 MEDICAO = json.loads(
