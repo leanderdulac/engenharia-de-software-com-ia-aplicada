@@ -133,6 +133,15 @@ A caixa [`caixas/inferencia-prefill-decode.md`](./caixas/inferencia-prefill-deco
 
 Citar o endereço **não** transfere licença nem implica endosso.
 
+## Destilação e RLHF de brinquedo (citação, sem cópia)
+
+A caixa [`caixas/destilacao-rlhf.md`](./caixas/destilacao-rlhf.md) mede um professor tabular ensinando um aluno com menos parâmetros, e uma política de três ações com prêmio verdadeiro ou prêmio de comprimento. Não copia texto nem número dos papers. Não reimplementa o DPO: o cheatsheet continua no M09, o treino no A8, a referência no A9, e a destilação com modelo de linguagem no A10. Modelo de linguagem, reward model neural, GPU e custo ficam `nao_calibrado`.
+
+- Hinton, Vinyals e Dean, 2015: https://arxiv.org/abs/1503.02531
+- Ouyang et al., 2022: https://arxiv.org/abs/2203.02155
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.
