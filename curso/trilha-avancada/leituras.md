@@ -35,3 +35,22 @@ James, Witten, Hastie, Tibshirani (e Taylor na ed. Python). *An Introduction to 
 ## llm-course (Apache-2.0)
 
 Leitura extra isolada: [`NOTICE.md`](./NOTICE.md). Não substitui A3/A13/A14.
+
+## Second Brain OS (MIT)
+
+Leitura opcional, não vale nota. Guia em inglês de @undefinedKi: <https://secondbrainos.dev/> (repositório <https://github.com/undefined-ui/second-brain-os>). Licença MIT, commit conferido `53aea8231aff3024352e21839dc08668f7ecc0b9`. As páginas que copiamos estão em [`caixas/second-brain-os/fonte-mit/`](./caixas/second-brain-os/fonte-mit/INDICE.md). A caixa que aponta as lacunas é [`caixas/second-brain-os.md`](./caixas/second-brain-os.md).
+
+| Tema | Página do guia (commit 53aea82) | Liga no curso |
+| --- | --- | --- |
+| Mapa: agente ou workflow | <https://github.com/undefined-ui/second-brain-os/blob/53aea8231aff3024352e21839dc08668f7ecc0b9/docs/course-0-map/agents-or-workflows.md> | M04; caixas de harness |
+| Contexto: lost in the middle, cache, quatro lugares | [cópia](./caixas/second-brain-os/fonte-mit/course-1-context/how-models-read.md) | M04 unidade 5; [harness do zero](./caixas/harness-do-zero.md) |
+| Laço: quatro partes | <https://github.com/undefined-ui/second-brain-os/blob/53aea8231aff3024352e21839dc08668f7ecc0b9/docs/course-2-loop/the-four-parts.md> | [harness do zero](./caixas/harness-do-zero.md); [runtime CodeAct](./caixas/runtime-codeact.md) |
+| Condições de parada | [cópia](./caixas/second-brain-os/fonte-mit/track-loop/stop-conditions.md) | [harness do zero](./caixas/harness-do-zero.md) (teto); [caixa](./caixas/second-brain-os.md) (repetição e ratchet) |
+| Gate barato, falha fechada | [cópia](./caixas/second-brain-os/fonte-mit/course-3-gate/cheap-decisions.md) | M02 lab 01; [número no código](./caixas/numero-no-codigo.md) |
+| Harness: quatro anéis | <https://github.com/undefined-ui/second-brain-os/blob/53aea8231aff3024352e21839dc08668f7ecc0b9/docs/course-4-harness/the-four-rings.md> | caixas de harness |
+| Ferramentas e MCP | <https://github.com/undefined-ui/second-brain-os/blob/53aea8231aff3024352e21839dc08668f7ecc0b9/docs/track-harness/tools-and-mcp.md> | [injeção de prompt](./caixas/injecao-de-prompt.md) |
+| Evals de resultado e de caminho | [checagens](./caixas/second-brain-os/fonte-mit/course-5-evals/two-kinds-of-checks.md), [juiz](./caixas/second-brain-os/fonte-mit/track-evals/llm-as-judge.md) | [evals](./caixas/evals-confianca.md); A14 |
+| Grafos: quando usar | <https://github.com/undefined-ui/second-brain-os/blob/53aea8231aff3024352e21839dc08668f7ecc0b9/docs/track-graph/why-graphs.md> | [RAG híbrido](./caixas/rag-hibrido-do-zero.md); [entrevista](./caixas/entrevista-quando-usar.md) |
+| Wiki e RAG | [cópia](./caixas/second-brain-os/fonte-mit/second-brain/wiki-vs-rag.md) | [RAG híbrido](./caixas/rag-hibrido-do-zero.md) |
+| Produção | <https://github.com/undefined-ui/second-brain-os/blob/53aea8231aff3024352e21839dc08668f7ecc0b9/docs/course-6-production/operating-agents.md> | M06; M08 |
+| Lista de leituras do guia | <https://secondbrainos.dev/resources.html> | — |

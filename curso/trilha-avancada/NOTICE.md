@@ -159,6 +159,40 @@ A caixa [`caixas/evals-confianca.md`](./caixas/evals-confianca.md) mede uma tabe
 
 Citar o endereço **não** transfere licença nem implica endosso.
 
+## @undefinedKi — Second Brain OS (MIT; cópia com aviso)
+
+O guia Second Brain OS (@undefinedKi, repositório undefined-ui/second-brain-os, site https://secondbrainos.dev/) é distribuído sob a licença MIT. Commit conferido: 53aea8231aff3024352e21839dc08668f7ecc0b9. A cópia está em [`caixas/second-brain-os/fonte-mit/`](./caixas/second-brain-os/fonte-mit/INDICE.md), com o [LICENSE](./caixas/second-brain-os/fonte-mit/LICENSE-original/LICENSE) ao lado. A caixa [`caixas/second-brain-os.md`](./caixas/second-brain-os.md) é texto nosso e aponta para essas cópias. As cópias mantêm a licença MIT e não são relicenciadas pela trilha nem pelo tronco UniPDS (CC BY-NC-ND 4.0). O aviso de copyright do original não traz nome de titular; fica como está.
+
+```
+MIT License
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+Números citados pelo guia (benchmarks, preços, alegações de fornecedores) são alegações das fontes que ele aponta, marcadas `ilustrativo_nao_medido` na caixa, não medições desta trilha. Papers, whitepapers do Google e o gist do Karpathy entram só como link, dentro das cópias.
+
+- Site: https://secondbrainos.dev/
+- Repositório: https://github.com/undefined-ui/second-brain-os
+- Divulgação no X pelo MIT CSAIL: https://x.com/MIT_CSAIL/status/2132158665675112644 (o guia não é do MIT; o autor é @undefinedKi)
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.
