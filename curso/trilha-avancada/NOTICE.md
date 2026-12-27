@@ -193,6 +193,14 @@ Números citados pelo guia (benchmarks, preços, alegações de fornecedores) s�
 - Repositório: https://github.com/undefined-ui/second-brain-os
 - Divulgação no X pelo MIT CSAIL: https://x.com/MIT_CSAIL/status/2132158665675112644 (o guia não é do MIT; o autor é @undefinedKi)
 
+## Faria — Recursive Self-Improvement (citação, sem cópia)
+
+A caixa [`caixas/rsi-autoaperfeicoamento.md`](./caixas/rsi-autoaperfeicoamento.md) aponta o paper de Samuel Faria (BTG Pactual), *Recursive Self-Improvement: The Foundations of Self-Transforming Intelligence*, alphaXiv, 23 de dezembro de 2026. Todos os direitos reservados a quem os detém. Esta trilha não copia texto, figura, tabela nem número desse paper. O resumo na caixa e em [`leituras.md`](./leituras.md) é autoral. O laboratório em `caixas/rsi-autoaperfeicoamento/` é original: solucionador de uma dimensão, melhorador de regra, aceite ruidoso, avaliador arquivado e limiar de amortização. RSI em modelo de linguagem, melhorador neural, aceleração em pesquisa real, custo de treino e avaliador humano ficam `nao_calibrado`. Curvas analíticas do paper e resultados publicados de otimização de prompt ficam `ilustrativo_nao_medido`.
+
+- https://www.alphaxiv.org/abs/2612.recursive-self-improvement-intelligence (acesso 2026-12-27)
+
+Citar o endereço **não** transfere licença nem implica endosso.
+
 ## Papers (citação acadêmica, não código)
 
 Ver os `referencias.md` de cada módulo publicado. Citar um paper não transfere a licença do artigo para esta pasta.
