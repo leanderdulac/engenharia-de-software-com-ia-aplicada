@@ -36,6 +36,10 @@ James, Witten, Hastie, Tibshirani (e Taylor na ed. Python). *An Introduction to 
 
 Leitura extra isolada: [`NOTICE.md`](./NOTICE.md). Não substitui A3/A13/A14.
 
+## Faria — Recursive Self-Improvement (citação, sem cópia)
+
+Leitura opcional, não vale nota. Samuel Faria (BTG Pactual). *Recursive Self-Improvement: The Foundations of Self-Transforming Intelligence*. alphaXiv, 23 de dezembro de 2026. <https://www.alphaxiv.org/abs/2612.recursive-self-improvement-intelligence> (acesso 2026-12-27). Todos os direitos reservados a quem os detém. Esta trilha não copia trecho, figura nem número. Resumo autoral: o texto trata autoaperfeiçoamento recursivo como família de afirmações condicionais sobre capacidade de melhoria herdada, e separa persistência, recursão estrutural, recursão efetiva e aceleração. A caixa que mede essas distinções no brinquedo é [`caixas/rsi-autoaperfeicoamento.md`](./caixas/rsi-autoaperfeicoamento.md).
+
 ## Second Brain OS (MIT)
 
 Leitura opcional, não vale nota. Guia em inglês de @undefinedKi: <https://secondbrainos.dev/> (repositório <https://github.com/undefined-ui/second-brain-os>). Licença MIT, commit conferido `53aea8231aff3024352e21839dc08668f7ecc0b9`. As páginas que copiamos estão em [`caixas/second-brain-os/fonte-mit/`](./caixas/second-brain-os/fonte-mit/INDICE.md). A caixa que aponta as lacunas é [`caixas/second-brain-os.md`](./caixas/second-brain-os.md).
